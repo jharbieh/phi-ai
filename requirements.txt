@@ -1,0 +1,8 @@
+# Core runtime dependencies - keep these lightweight. Install torch/transformers manually as needed.
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.2
+matplotlib>=3.7
+jupyter>=1.0
+
+# Add heavy ML frameworks manually (see README)

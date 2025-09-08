@@ -1,0 +1,42 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Data, models, outputs
+data/
+models/
+outputs/
+
+# PyInstaller
+dist/
+build/
+
+# MacOS
+.DS_Store
+
+# Logs
+*.log
+
+# Secrets
+.env
+
+# Notebook metadata
+*.ipynb
+
+# Windows
+Thumbs.db
+
+# Keep the repo clean
+!.gitkeep
